@@ -1,0 +1,15 @@
+.hero {
+  height: 100vh; /* ya jitni height chahiye */
+  background-image: url('Food\ bg.jpg');
+  background-size: cover;      /* poore area me cover ho jayegi */
+  background-position: center; /* beech me set rahegi */
+  background-repeat: no-repeat;
+}
+
+/* Jo content center me chahiye usko align karne ke liye */
+.hero .content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding-top: 100px; /* adjust kar sakte ho */
+  color: #000; /* ya jo bhi color chahiye */
+}

@@ -1,0 +1,32 @@
+.w1{
+    background-color: blueviolet;
+    padding: 20px;
+    border: 5px solid black;
+
+}
+.w2{
+    background-color: lightblue;
+    padding: 20px;
+    border: 5px solid black;
+     margin-top: 10px;
+}
+button{
+    background-color: rgb(147, 158, 174);
+    border-radius: 20px;
+    height: 20px;
+    border: 2px solid rgb(85, 20, 44);
+}
+h2{
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+    background-color: blue;
+}
+.w3{
+    display: flex;
+    background-color: brown;
+    justify-content: space-evenly;
+    box-shadow: 0px 0px 20px 0px rgb(66, 66, 36);
+    margin: 60px;
+
+}
